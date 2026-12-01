@@ -1,31 +1,28 @@
 
-
-<img align="right" width="150" src="https://raw.githubusercontent.com/Haoyi-SJTU/Haoyi-SJTU/main/figure/figure.jpg" alt="宋浩艺" />
-
-# 宋浩艺 · Haoyi Song
-
-<p align="left">
-  <a href="./README.en.md"><img src="https://img.shields.io/badge/Language-English-blue.svg" alt="Switch to English" /></a>
+ switch to <a href="./README.en.md"><img src="https://img.shields.io/badge/Language-English-blue.svg" alt="Switch to English" /></a>
 </p>
+
+
+# 宋浩艺
+<img align="right" width="158" src="https://raw.githubusercontent.com/Haoyi-SJTU/Haoyi-SJTU/main/figure/figure.jpg" alt="宋浩艺" />
+<p align="left">
+
 
 上海交通大学机器人研究所博士研究生，IEEE 学生会员。参编《设计与制造》课程教材。
 
+博士课题：绳驱动超冗余机器人末端位姿测量与误差补偿研究
+
 电子邮箱 · [songhaoyi@sjtu.edu.cn](mailto:songhaoyi@sjtu.edu.cn)　·　业余无线电呼号 · [BH4HIE](https://www.qrz.com/db/BH4HIE)
-
-<!-- <br clear="all" /> -->
-
-<!-- [教育经历](#教育经历)　·　[研究项目](#研究项目)　·　[论文与专利](#论文与专利)　·　[GitHub](#github) -->
 
 ## 教育经历
 
-<img align="right" width="66" src="https://vi.sjtu.edu.cn/img/base/Logo.png" />
+<img align="right" width="58" src="https://vi.sjtu.edu.cn/img/base/Logo.png" />
 
 - `PhD` 上海交通大学机械与动力工程学院机器人研究所
 
      📌 2020.09 – 2026.12  &emsp; 📍 上海
-  - 研究方向: 绳驱动超冗余机器人末端测量与误差补偿
 
-<img align="right" width="66" src="https://raw.githubusercontent.com/Haoyi-SJTU/Haoyi-SJTU/main/figure/seu.png" />
+<img align="right" width="58" src="https://raw.githubusercontent.com/Haoyi-SJTU/Haoyi-SJTU/main/figure/seu.png" />
 
 - `BA` 东南大学机械工程学院
 
@@ -99,7 +96,9 @@
 
 <p align="center">
   <img width="300" src="https://raw.githubusercontent.com/Haoyi-SJTU/Haoyi-SJTU/main/figure/about.png" alt="Haoyi-SJTU 的个人主页配图" />
+  <div align="left"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haoyi-SJTU&hide=TeX,html&hide_title=true&hide_border=true&layout=compact&langs_count=6&text_color=000&icon_color=fff&bg_color=ccebc5,a8ddb5,7bccc4,4eb3d3&theme=graywhite" /> 
 </p>
+
 
 <p align="center">
   <a href="https://github.com/Haoyi-SJTU?tab=repositories">全部代码仓库</a>　·　
