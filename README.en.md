@@ -1,15 +1,16 @@
-
-
-<img align="right" width="150" src="https://raw.githubusercontent.com/Haoyi-SJTU/Haoyi-SJTU/main/figure/figure.jpg" alt="Haoyi Song" />
-
-# Haoyi Song
-
 <p align="left">
+  切换至：
   <a href="./README.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-blue.svg" alt="Switch to Simplified Chinese" /></a>
 </p>
 
-I am a PhD student at the Institute of Robotics at Shanghai Jiao Tong University and an IEEE Student Member. I contributed to the textbook for the *Design and Manufacturing* course.
+# Haoyi Song
 
+<img align="right" width="158" src="https://raw.githubusercontent.com/Haoyi-SJTU/Haoyi-SJTU/main/figure/figure.jpg" alt="Haoyi Song" />
+
+I am a PhD student at Shanghai Jiao Tong University and an IEEE Student Member. I contributed to the textbook for the *Design and Manufacturing* course.
+
+PhD Research focus: End-effector measurement and error compensation for cable-driven hyper-redundant robots.
+  
 Email · [songhaoyi@sjtu.edu.cn](mailto:songhaoyi@sjtu.edu.cn) · Amateur radio callsign · [BH4HIE](https://www.qrz.com/db/BH4HIE)
 
 <!-- <br clear="all" /> -->
@@ -18,14 +19,13 @@ Email · [songhaoyi@sjtu.edu.cn](mailto:songhaoyi@sjtu.edu.cn) · Amateur radio 
 
 ## Education
 
-<img align="right" width="66" src="https://vi.sjtu.edu.cn/img/base/Logo.png" alt="Shanghai Jiao Tong University logo" />
+<img align="right" width="58" src="https://vi.sjtu.edu.cn/img/base/Logo.png" alt="Shanghai Jiao Tong University logo" />
 
 - `PhD` Institute of Robotics, School of Mechanical Engineering, Shanghai Jiao Tong University
 
      📌 2020.09 – 2026.12  &emsp; 📍 Shanghai
-  - Research focus — end-effector measurement and error compensation for cable-driven hyper-redundant robots
 
-<img align="right" width="66" src="https://raw.githubusercontent.com/Haoyi-SJTU/Haoyi-SJTU/main/figure/seu.png" alt="Southeast University logo" />
+<img align="right" width="58" src="https://raw.githubusercontent.com/Haoyi-SJTU/Haoyi-SJTU/main/figure/seu.png" alt="Southeast University logo" />
 
 - `BA` School of Mechanical Engineering, Southeast University
 
