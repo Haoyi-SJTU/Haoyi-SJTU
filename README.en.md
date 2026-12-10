@@ -7,7 +7,7 @@
 
 <img align="right" width="158" src="https://raw.githubusercontent.com/Haoyi-SJTU/Haoyi-SJTU/main/figure/figure.jpg" alt="Haoyi Song" />
 
-I am a PhD student at Shanghai Jiao Tong University and an IEEE Student Member. I contributed to the textbook for the *Design and Manufacturing* course.
+I am a PhD student at Shanghai Jiao Tong University and _IEEE Student Member_. I contributed to the textbook for the *Design and Manufacturing* course.
 
 PhD Research focus: End-effector measurement and error compensation for cable-driven hyper-redundant robots.
   
